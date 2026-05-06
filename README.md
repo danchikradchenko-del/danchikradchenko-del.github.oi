@@ -1,2 +1,2 @@
-# danchikradchenko-del.github.oi
+# danchikradchenko-del.github.io
 Сайт визитка HTML, CSS
